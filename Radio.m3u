@@ -1,0 +1,37 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Netherlands",NPO Radio 1
+https://icecast.omroep.nl/radio1-sb-mp3
+
+#EXTINF:-1 group-title="Netherlands",NPO Radio 2
+https://icecast.omroep.nl/radio2-bb-mp3
+
+#EXTINF:-1 group-title="Netherlands",NPO 3FM
+https://icecast.omroep.nl/3fm-bb-mp3
+
+#EXTINF:-1 group-title="Netherlands",NPO FunX
+https://icecast.omroep.nl/funx-bb-mp3
+
+#EXTINF:-1 group-title="Netherlands",Radio 538
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3
+
+#EXTINF:-1 group-title="Netherlands",100% NL
+https://stream.100p.nl/100pctnl.mp3
+
+#EXTINF:-1 group-title="Morocco",Hit Radio
+https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3
+
+#EXTINF:-1 group-title="Morocco",Hit Radio Mgharba
+https://mgharba.ice.infomaniak.ch/mgharba-128.mp3
+
+#EXTINF:-1 group-title="Morocco",MFM Radio
+https://a5.asurahosting.com:7980/radio.mp3
+
+#EXTINF:-1 group-title="Morocco",Aswat FM
+https://broadcast.ice.infomaniak.ch/aswat-high.mp3
+
+#EXTINF:-1 group-title="Morocco",Med Radio
+http://medradio.ice.infomaniak.ch/medradio-128.mp3
+
+#EXTINF:-1 group-title="Morocco",Medi 1 Radio Maghreb
+https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8
